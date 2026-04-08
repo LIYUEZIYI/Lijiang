@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Lijiang - Ancient Town</title>
+<meta charset="utf-8">
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Gill Sans', 'Gill Sans MT', sans-serif;
+  min-height: 100vh;
+  background: #2d3436;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.card {
+  width: 500px;
+  height: 600px;
+  background: #636e72;
+  position: relative;
+  overflow: hidden;
+}
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.8;
+}
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 60px 40px;
+  background: linear-gradient(transparent, rgba(0,0,0,0.8));
+}
+.overlay h1 {
+  color: #dfe6e9;
+  font-size: 56px;
+  font-weight: 300;
+  letter-spacing: 12px;
+  margin-bottom: 15px;
+}
+.overlay p {
+  color: #b2bec3;
+  font-size: 13px;
+  letter-spacing: 4px;
+  margin-bottom: 40px;
+}
+.overlay a {
+  display: inline-block;
+  padding: 14px 35px;
+  background: transparent;
+  border: 1px solid #dfe6e9;
+  color: #dfe6e9;
+  text-decoration: none;
+  font-size: 11px;
+  letter-spacing: 3px;
+  transition: all 0.3s;
+}
+.overlay a:hover {
+  background: #dfe6e9;
+  color: #2d3436;
+}
+</style>
+</head>
+<body>
+  <div class="card">
+    <img src="images/lijiang-main.jpeg" alt="Lijiang">
+    <div class="overlay">
+      <h1>LIJIANG</h1>
+      <p>WHERE TIME STANDS STILL</p>
+      <a href="town.html">ENTER</a>
+    </div>
+  </div>
+</body>
+</html>

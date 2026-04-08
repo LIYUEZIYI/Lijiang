@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Lijiang Landscape</title>
+<meta charset="utf-8">
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Gill Sans', 'Gill Sans MT', sans-serif;
+  background: #2d3436;
+  color: #dfe6e9;
+}
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 30px 50px;
+  display: flex;
+  justify-content: space-between;
+  z-index: 100;
+}
+nav .logo {
+  font-size: 18px;
+  letter-spacing: 4px;
+  color: #dfe6e9;
+}
+nav .links a {
+  color: rgba(223,230,233,0.6);
+  text-decoration: none;
+  margin-left: 40px;
+  font-size: 12px;
+  letter-spacing: 2px;
+  transition: color 0.3s;
+}
+nav .links a:hover {
+  color: #dfe6e9;
+}
+main {
+  padding-top: 100px;
+}
+.full-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+.full-section img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.6;
+}
+.content {
+  position: relative;
+  z-index: 1;
+  max-width: 800px;
+  text-align: center;
+  padding: 60px;
+}
+.content h2 {
+  font-size: 48px;
+  font-weight: 300;
+  letter-spacing: 8px;
+  margin-bottom: 30px;
+  color: #dfe6e9;
+}
+.content .meta {
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: #74b9ff;
+  margin-bottom: 40px;
+}
+.content p {
+  font-size: 16px;
+  line-height: 2;
+  color: rgba(223,230,233,0.8);
+  margin-bottom: 25px;
+}
+.divider {
+  width: 60px;
+  height: 1px;
+  background: #74b9ff;
+  margin: 50px auto;
+}
+</style>
+</head>
+<body>
+  <nav>
+    <div class="logo">LIJIANG</div>
+    <div class="links">
+      <a href="index.html">HOME</a>
+      <a href="town.html">TOWN</a>
+      <a href="#">LANDSCAPE</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="full-section">
+      <img src="images/dayan-preview.jpeg" alt="Dayan Old Town">
+      <div class="content">
+        <h2>DAYAN OLD TOWN</h2>
+        <div class="meta">UNESCO WORLD HERITAGE SITE</div>
+        <p>The ancient town of Dayan has stood for over 800 years as the cultural and commercial center of the Naxi people. Its unique urban planning follows traditional Naxi and Han architectural principles, with wooden houses featuring intricate carvings and upturned eaves.</p>
+        <div class="divider"></div>
+        <p>The town's most distinctive feature is its sophisticated water system. Three main streams divide into numerous channels that flow past every home, providing water for daily use while creating a soothing acoustic backdrop of flowing water throughout the town.</p>
+      </div>
+    </section>
+
+    <section class="full-section">
+      <img src="images/jade-preview.jpeg" alt="Jade Dragon Mountain">
+      <div class="content">
+        <h2>JADE DRAGON SNOW MOUNTAIN</h2>
+        <div class="meta">SACRED NAXI SANCTUARY</div>
+        <p>Rising 5,596 meters above sea level, Jade Dragon Snow Mountain is the southernmost glacier in the Northern Hemisphere. Its thirteen peaks resemble a giant dragon resting in the clouds, giving the mountain its poetic name.</p>
+        <div class="divider"></div>
+        <p>For the Naxi people, this mountain is sacred, believed to be the embodiment of their protective deity. The mountain's glaciers feed the rivers that sustain Lijiang, while its changing colors throughout the day create an ever-shifting spectacle of natural beauty.</p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
